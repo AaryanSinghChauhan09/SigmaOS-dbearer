@@ -1,0 +1,25 @@
+# ---
+# schema: .sigmaos-component JSON schema
+# ---
+
+[component]
+name = "sigmaos-dbearer"
+kind = "service"
+version = "0.1.0"
+format = "cargo"
+id = "sigmaos-dbearer"
+license = "GPL-3.0-or-later"
+description = "Database client toolkit: connection-string parsing, query result modeling, and migration management for SigmaOS"
+
+[component.metadata]
+category = "database"
+branch = "main"
+docs = "github-wiki"
+
+[contract]
+provides = ["db-clients", "query-toolkit"]
+depends_on = []
+
+[maturity]
+status = "Beta"
+test_evidence = "unit tests in src/lib.rs"
