@@ -1,6 +1,6 @@
 ---
 name: sigmaos-dbearer-maintenance
-description: Maintain SigmaOS-dbearer (database): Database client toolkit: connection-string parsing, query result modeling, and migration management for SigmaOS
+description: "Maintain SigmaOS-dbearer (database): Database client toolkit: connection-string parsing, query result modeling, and migration management for SigmaOS"
 ---
 
 # SigmaOS-dbearer Maintenance & Parity Skill
