@@ -4,7 +4,7 @@ Database client toolkit: connection-string parsing, query result modeling, and m
 
 ## Overview
 
-`SigmaOS-dbearer` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-dbearer` — Database client toolkit: connection-string parsing, query result modeling, and migration management for SigmaOS. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
