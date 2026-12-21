@@ -8,11 +8,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-dbearer
 - **Description:** Database client toolkit: connection-string parsing, query result modeling, and migration management for SigmaOS
-- **Implementation:** Rust crate — 2 source file(s), ~643 LOC
+- **Implementation:** Rust — 2 source file(s), ~643 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Beta
 - **Tests:** no `tests/` dir · **CI workflows:** 1
 - **Last commit:** docs(readme): regenerate from component state + real CLI usage (2026-12-21)
-- **Working tree:** clean
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
