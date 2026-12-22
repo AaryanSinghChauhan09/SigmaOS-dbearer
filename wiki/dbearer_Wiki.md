@@ -6,7 +6,7 @@ Database client toolkit: connection-string parsing, query result modeling, and m
 
 SigmaOS-dbearer is a SigmaOS component. **Kind:** service · **Category:** database
 
-**Provides:** `db-clients` `query-toolkit`
+**Provides:** `db-clients`, `query-toolkit`
 
 **Depends on:** (none)
 
