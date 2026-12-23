@@ -8,6 +8,7 @@ kind = "service"
 version = "0.1.0"
 format = "cargo"
 id = "sigmaos-dbearer"
+language = "rust"
 license = "GPL-3.0-or-later"
 description = "Database client toolkit: connection-string parsing, query result modeling, and migration management for SigmaOS"
 
