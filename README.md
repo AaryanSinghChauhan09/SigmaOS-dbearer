@@ -4,7 +4,7 @@
 - **Kind:** service
 - **Language:** Rust · **Maturity:** Beta
 - **Implementation:** Rust crate — 2 source file(s), ~643 non-empty LOC
-- **Tests:** none detected
+- **Tests:** inline/unit tests detected
 - **Provides:** `db-clients`, `query-toolkit`
 
 ## Test evidence
